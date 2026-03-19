@@ -1,0 +1,15 @@
+{
+    "dotnetAcquisitionExtension.highVerbosity": true,
+    "dotnetAcquisitionExtension.showResetDataCommand": true,
+    "dotnetAcquisitionExtension.suppressOutput": true,
+    "aks.simplifiedMenuStructure": true,
+    "azure.customkubectl.commands": [
+    
+    ],
+    "appService.connections": [
+    
+    ],
+    "workbench.editor.alwaysShowEditorActions": true,
+    "workbench.editor.centeredLayoutFixedWidth": true,
+    "workbench.editor.closeOnFileDelete": true
+}
